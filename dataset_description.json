@@ -1,0 +1,38 @@
+{
+  "Name": "ANPHY-Sleep (Wei et al., 2024)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Xiaoyan Wei",
+    "Tamir Avigdor",
+    "Alyssa Ho",
+    "Erica Minato",
+    "Alfonso Garcia-Asensi",
+    "Jessica Royer",
+    "Yingqi Wang",
+    "Katharina Schiller",
+    "Boris C. Bernhardt",
+    "Birgit Frauscher"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "All study participants provided written informed consent to the open publication of the data according to the study protocol approved by the Research Ethics Board of the Montreal Neurological Hospital and Institute (MP-37-2018-3886)."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/r26fh/",
+      "DOI": "10.17605/OSF.IO/R26FH"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-03722-1"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework ANPHY-Sleep EDF+C BIDS curator",
+      "Description": "Curated OSF doi:10.17605/OSF.IO/R26FH overnight 1000 Hz 93-channel HD-EEG+PSG EDF+C recordings with in-place header date scrubbing, '?'->'uV' EOG/EMG physical_dimension header normalization, 30-s AASM sleep stage events, and 83-electrode 3D digitized coordinates."
+    }
+  ]
+}

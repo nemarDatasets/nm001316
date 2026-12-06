@@ -1,0 +1,53 @@
+{
+  "sex": {
+    "Description": "Biological sex of healthy adult participant",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Participant age at sleep recording",
+    "Units": "years"
+  },
+  "trt_min": {
+    "Description": "Total recording time (lights-off to lights-on) from clinical PSG report",
+    "Units": "min"
+  },
+  "tst_min": {
+    "Description": "Total sleep time across N1, N2, N3, and REM stages",
+    "Units": "min"
+  },
+  "sleep_efficiency_pct": {
+    "Description": "Sleep efficiency (100 * TST / TRT)",
+    "Units": "%"
+  },
+  "sol_min": {
+    "Description": "Sleep onset latency from lights-out to first sleep epoch",
+    "Units": "min"
+  },
+  "reml_min": {
+    "Description": "REM sleep latency from sleep onset to first REM epoch",
+    "Units": "min"
+  },
+  "waso_min": {
+    "Description": "Wake after sleep onset duration",
+    "Units": "min"
+  },
+  "n1_min": {
+    "Description": "Total duration of AASM NREM stage N1 sleep",
+    "Units": "min"
+  },
+  "n2_min": {
+    "Description": "Total duration of AASM NREM stage N2 sleep",
+    "Units": "min"
+  },
+  "n3_min": {
+    "Description": "Total duration of AASM NREM stage N3 slow-wave sleep",
+    "Units": "min"
+  },
+  "rem_min": {
+    "Description": "Total duration of AASM REM sleep",
+    "Units": "min"
+  }
+}

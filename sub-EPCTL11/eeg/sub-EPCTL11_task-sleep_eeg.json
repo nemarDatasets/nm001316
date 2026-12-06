@@ -1,0 +1,22 @@
+{
+  "TaskName": "sleep",
+  "TaskDescription": "Uninterrupted overnight laboratory sleep recording combining 83-channel 10-10 high-density scalp EEG with standard AASM polysomnography (EOG, submental and bilateral anterior tibialis EMG, and modified lead-II ECG) from lights-out until morning awakening, manually scored in 30-s epochs according to AASM guidelines in Polysmith 12.0 (Wei et al., Scientific Data 2024).",
+  "Manufacturer": "Nihon Kohden",
+  "ManufacturersModelName": "JE-120",
+  "SoftwareVersions": "Polysmith 12.0; AnyWave EDF+ exporter",
+  "EEGReference": "unreferenced common recording reference (scored with mastoid montage)",
+  "EEGPlacementScheme": "10-10",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1000.0,
+  "EEGChannelCount": 83,
+  "EOGChannelCount": 2,
+  "EMGChannelCount": 6,
+  "ECGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 23757.0,
+  "InstitutionName": "Montreal Neurological Institute and Hospital, McGill University"
+}

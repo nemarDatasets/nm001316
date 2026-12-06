@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG curation of ANPHY-Sleep (doi:10.17605/OSF.IO/R26FH; 29 healthy adults, 217.80 hours of overnight 1000 Hz 83-channel Nihon Kohden JE-120 HD-EEG + EOG + EMG + ECG continuous EDF+C recordings with 30-s AASM sleep stage annotations and 3D digitized electrode positions).

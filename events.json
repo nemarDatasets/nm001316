@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "LongName": "Epoch onset",
+    "Description": "Start time of scored 30-s sleep epoch relative to EDF recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Epoch duration",
+    "Description": "Duration of scored sleep epoch (nominally 30 s per AASM standard)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "AASM sleep stage annotation",
+    "Description": "Manual 30-s sleep stage score exported from Neurotronics Polysmith 12.0 by a board-certified polysomnography technologist according to AASM guidelines (Wei et al., Scientific Data 2024)",
+    "Levels": {
+      "L": "Lights-on / pre-lights-out or post-awakening laboratory state (Readme.txt)",
+      "N/A": "Unscored or indeterminate epoch in upstream Polysmith sleep scoring export",
+      "N1": "Non-rapid eye movement (NREM) sleep stage N1 epoch (30-s AASM manual sleep stage annotation)",
+      "N2": "Non-rapid eye movement (NREM) sleep stage N2 epoch (30-s AASM manual sleep stage annotation)",
+      "N3": "Non-rapid eye movement (NREM) sleep stage N3 slow-wave sleep epoch (30-s AASM manual sleep stage annotation)",
+      "R": "Rapid eye movement (REM) sleep epoch (30-s AASM manual sleep stage annotation)",
+      "W": "Wakefulness epoch (30-s AASM manual sleep stage annotation)"
+    }
+  }
+}

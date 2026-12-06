@@ -1,0 +1,5 @@
+{
+  "EEGCoordinateSystem": "Other",
+  "EEGCoordinateUnits": "cm",
+  "EEGCoordinateSystemDescription": "Co-registered group-average digitized 3D scalp electrode coordinates across healthy adults from 'Co-registered average positions.pos' (x=anterior, y=left, z=superior, in cm; Wei et al., Scientific Data 2024)."
+}

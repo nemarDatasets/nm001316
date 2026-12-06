@@ -1,0 +1,8 @@
+{
+  "filename": {
+    "Description": "Relative path to the overnight EDF+C recording"
+  },
+  "acq_time": {
+    "Description": "Acquisition timestamp (anonymized to n/a)"
+  }
+}
