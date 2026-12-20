@@ -1,3 +1,9 @@
+1.0.2	2026-12-20
+  - Set dataset_description.json Name to "ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)" (40 characters, meeting the 25-character minimum, with the OSF source key suffix and no author/year).
+  - Aligned README.md H1 verbatim with the Name field.
+  - Whole-repo parity check: corrected README TRT total to 201.65 h (sum of participants.tsv trt_min), added explicit participant/session/recording/channel/sampling-rate counts, and rewrote File layout to list every tracked file and per-subject sub-*_scans.tsv and eeg/ sidecars.
+  - Bumped Version to 1.0.2.
+
 1.0.1	2026-12-20
   - Set dataset_description.json Name to exact OSF source title "ANPHY-Sleep" (keeping Wei et al., 2024 in README.md and HowToAcknowledge).
   - Pinned SourceDatasets[0].Version to "1", replaced abridged LICENSE with official CC0-1.0 text, added File layout section to README.md, and bumped Version to 1.0.1.

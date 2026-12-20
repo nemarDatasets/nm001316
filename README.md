@@ -1,4 +1,4 @@
-# ANPHY-Sleep
+# ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)
 
 ## Overview
 
@@ -6,7 +6,7 @@
 
 ## Cohort, Upstream OSF Inventory, and Header Normalization (`doi:10.17605/OSF.IO/R26FH`)
 
-- **Complete 29-participant cohort (`sub-EPCTL01`–`sub-EPCTL29`)**: All `29` overnight recordings (`EPCTL01-2025.zip` [`EPCTL01 - fixed.edf`] and `EPCTL02.zip`–`EPCTL29.zip`, `217.7975` hours total continuous recording duration including pre-lights-out/post-awakening `L` epochs; lights-off-to-lights-on `TRT` sums to `202.64` hours across participants) are included. Individual demographics and clinical sleep macrostructure metrics (`TRT`, `TST`, sleep efficiency, `SOL`, `REML`, `WASO`, and `N1`/`N2`/`N3`/`REM` durations) from `Details information for healthy subjects.csv` are preserved in `participants.tsv` and documented in `participants.json`.
+- **Complete 29-participant cohort (`sub-EPCTL01`–`sub-EPCTL29`)**: All `29` overnight recordings (`EPCTL01-2025.zip` [`EPCTL01 - fixed.edf`] and `EPCTL02.zip`–`EPCTL29.zip`, `217.7975` hours total continuous recording duration including pre-lights-out/post-awakening `L` epochs; lights-off-to-lights-on `TRT` sums to `201.65` hours across participants, the sum of `trt_min` in `participants.tsv`) are included. Individual demographics and clinical sleep macrostructure metrics (`TRT`, `TST`, sleep efficiency, `SOL`, `REML`, `WASO`, and `N1`/`N2`/`N3`/`REM` durations) from `Details information for healthy subjects.csv` are preserved in `participants.tsv` and documented in `participants.json`.
 - **In-place EDF+C header de-identification & unit normalization**: All `29` upstream recordings are continuous `EDF+C` files (`93` physiological channels at `1000 Hz` + `EDF Annotations`, `60 Hz` line frequency). Fixed `patient_id` (`X X X X`), `recording_id` (`Startdate X X X X`), and `startdate`/`starttime` (`01.01.85` / `00.00.00`) header fields were scrubbed in-place to remove acquisition calendar dates exported by `AnyWave_EDF+_exporter`. In the upstream AnyWave EDF signal headers, `EEG` and `ECG` channels specify `uV` (`[-8000, 8000]`), whereas bipolar `EOG` and surface `EMG` channels contain `'?'` in the 8-byte `physical_dimension` field (`[-10000, 10000]` microvolt range on the Nihon Kohden `JE-120` amplifier; Wei et al., 2024, Table 1); those `'?'` header fields were normalized in-place to `uV` (`µV` in `*_channels.tsv`) without modifying any 16-bit integer signal samples.
 - **3D electrode coordinates & companion OSF files**: Co-registered group-average 3D scalp coordinates (`x` anterior, `y` left, `z` superior, in `cm`) for all `83` collodion-glued 10-10 electrodes from `Co-registered average positions.pos` are mapped to each participant's exact EDF channel labels in `sub-*_electrodes.tsv` and `sub-*_coordsystem.json`. Downstream MATLAB/Python helper scripts (`Code.zip`) and `High-Density-SleepCleaner` binary channel-by-epoch mask matrices (`Artifact matrix.zip`) are omitted from the raw BIDS tree and remain available at `https://osf.io/r26fh/`.
 - **Authors note**: OSF metadata lists organizational account `ANPHY Lab` (`Birgit Frauscher` lab), while `dataset_description.json` `Authors` lists the full author team documented in `Readme.txt` and Wei et al. (*Scientific Data*, 2024, `10.1038/s41597-024-03722-1`).
@@ -33,7 +33,11 @@
 - `README.md`: dataset overview, cohort/header normalization notes, channel/event descriptions, ethics, and file layout.
 - `CHANGES`: release version history.
 - `LICENSE`: official CC0-1.0 legal text.
+- `.bidsignore`, `.gitignore`: BIDS validator and git ignore rules.
+- `.github/workflows/` (`bids-validation.yml`, `pr-merge.yml`, `version-check.yml`): CI workflows.
+- `.nemar/metadata.json`: NEMAR publication metadata.
 - `participants.tsv` / `participants.json`: demographics and overnight sleep macrostructure metrics for all 29 participants (`sub-EPCTL01`–`sub-EPCTL29`).
 - `events.json` and `scans.json`: AASM sleep stage event and scan table column definitions.
-- `sub-EPCTL01/eeg/` .. `sub-EPCTL29/eeg/`: 29 overnight 1000 Hz 93-channel HD-EEG + PSG EDF+C recordings with sidecars, channel tables, 30-s AASM event tables, and 3D electrode coordinates.
-- `derivatives/neuralreport/`: automated NeuralReport quality-control summary.
+- `sub-EPCTL01/` .. `sub-EPCTL29/`: one subject folder per participant, each with `sub-*_scans.tsv` and an `eeg/` folder holding the overnight 1000 Hz 93-channel HD-EEG + PSG EDF+C recording (`*_task-sleep_eeg.edf`, `*_task-sleep_eeg.json`), channel table (`*_task-sleep_channels.tsv`), 30-s AASM event table (`*_task-sleep_events.tsv`), electrode table (`*_electrodes.tsv`) and coordinate system (`*_coordsystem.json`).
+- Counts: 29 participants, 0 sessions (no `ses-*` directories), 29 recordings (one per participant), 93 channels per recording (83 EEG, 2 EOG, 6 EMG, 2 ECG), sampling rate 1000 Hz.
+- `derivatives/neuralreport/`: automated NeuralReport quality-control summary (`README.md`, `report.html`, `summary.json`, `dataset_description.json`).
