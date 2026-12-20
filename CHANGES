@@ -1,2 +1,6 @@
-1.0.0 2026-12-06
+1.0.1	2026-12-20
+  - Set dataset_description.json Name to exact OSF source title "ANPHY-Sleep" (keeping Wei et al., 2024 in README.md and HowToAcknowledge).
+  - Pinned SourceDatasets[0].Version to "1", replaced abridged LICENSE with official CC0-1.0 text, added File layout section to README.md, and bumped Version to 1.0.1.
+
+1.0.0	2026-12-06
   - Initial BIDS-EEG curation of ANPHY-Sleep (doi:10.17605/OSF.IO/R26FH; 29 healthy adults, 217.80 hours of overnight 1000 Hz 83-channel Nihon Kohden JE-120 HD-EEG + EOG + EMG + ECG continuous EDF+C recordings with 30-s AASM sleep stage annotations and 3D digitized electrode positions).
