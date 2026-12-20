@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "ANPHY-Sleep",
+  "description": "ANPHY-Sleep is an open sleep database of uninterrupted overnight 1,000 Hz high-density scalp EEG (83 channels) combined with AASM polysomnography (EOG, EMG, ECG). It covers 29 healthy adults aged 20-44 years, recorded at the McGill University Health Centre Research Institute / Montreal Neurological Institute. The BIDS release includes 30-second AASM sleep-stage annotations by a board-certified technologist, 3D digitized electrode coordinates, and participant sleep macrostructure metrics.",
+  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 system at 1000 Hz. They used 83 collodion-glued 10-10 scalp electrodes plus EOG, submental and bilateral anterior tibialis EMG, and modified lead-II ECG. Sleep stages were manually scored in 30-s epochs in Polysmith 12.0 following AASM guidelines. Electrode positions are co-registered group-average 3D coordinates.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Xiaoyan Wei": {},
     "Tamir Avigdor": {},
@@ -17,6 +22,30 @@
     "Boris C. Bernhardt": {},
     "Birgit Frauscher": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "High-density EEG"
+    },
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "healthy adults"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/OSF.IO/R26FH",
@@ -39,14 +68,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "ANPHY-Sleep (Wei et al., 2024)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "136 GB (31 files)"
   ],
@@ -55,33 +81,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "ANPHY-Sleep is an open database of uninterrupted overnight high-density scalp EEG (83 channels, 1000 Hz) combined with AASM polysomnography (EOG, EMG, ECG) from 29 healthy adults. Recordings were made at the McGill University Health Centre Research Institute / Montreal Neurological Institute and total about 218 hours. The BIDS curation includes 30-second sleep-stage annotations by a board-certified technologist, digitized 3D electrode coordinates, and participant-level sleep macrostructure metrics.",
-  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 system at 1000 Hz. They used 83 collodion-glued 10-10 scalp electrodes plus EOG, chin and bilateral anterior tibialis EMG, and modified lead-II ECG. Sleep stages were manually scored in 30-s epochs per AASM guidelines in Polysmith 12.0. EDF+C headers were de-identified and EOG/EMG physical units were normalized to uV.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "sleep staging"
-    },
-    {
-      "term": "healthy adults"
-    }
-  ],
-  "source_hash": "5758bd8f1b8636bfbd09872c3da85689fc0ee24b2219a957718bbb72654fa736"
+  "source_hash": "32fd48d7af2dee6a4f3cf80d2a2ab9818b7202b77b32ba689ed1cddb78a844ed"
 }
