@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ANPHY-Sleep",
-  "description": "ANPHY-Sleep is an open sleep database of uninterrupted overnight 1,000 Hz high-density scalp EEG (83 channels) combined with AASM polysomnography (EOG, EMG, ECG). It covers 29 healthy adults aged 20-44 years, recorded at the McGill University Health Centre Research Institute / Montreal Neurological Institute. The BIDS release includes 30-second AASM sleep-stage annotations by a board-certified technologist, 3D digitized electrode coordinates, and participant sleep macrostructure metrics.",
-  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 system at 1000 Hz. They used 83 collodion-glued 10-10 scalp electrodes plus EOG, submental and bilateral anterior tibialis EMG, and modified lead-II ECG. Sleep stages were manually scored in 30-s epochs in Polysmith 12.0 following AASM guidelines. Electrode positions are co-registered group-average 3D coordinates.",
+  "title": "ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)",
+  "description": "ANPHY-Sleep is an open database of uninterrupted overnight high-density scalp EEG (83 channels) recorded at 1,000 Hz together with AASM polysomnography (EOG, EMG, ECG) from 29 healthy adults aged 20-44. The dataset comprises about 217.8 hours of recordings with board-certified 30-second sleep stage annotations and co-registered 3D digitized electrode coordinates. It is curated in BIDS-EEG format to support research on sleep physiology and sleep EEG analysis.",
+  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 system at 1,000 Hz using 83 collodion-glued 10-10 scalp electrodes plus EOG, chin and bilateral anterior tibialis EMG, and modified lead-II ECG. Sleep stages were manually scored in 30-s epochs by a board-certified polysomnography technologist following AASM guidelines. Group-average 3D electrode coordinates were co-registered and mapped to each participant's channel labels.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "EEG"
     },
     {
-      "term": "High-density EEG"
+      "term": "high-density EEG"
     },
     {
       "term": "Polysomnography",
@@ -40,7 +40,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "sleep staging"
+      "term": "Sleep Stages",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012894"
     },
     {
       "term": "healthy adults"
@@ -84,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "32fd48d7af2dee6a4f3cf80d2a2ab9818b7202b77b32ba689ed1cddb78a844ed"
+  "source_hash": "bd9514ee91fd2342a4f39b5ef4db4a1e5e198686f5704f6a0b6d939906d17628"
 }
