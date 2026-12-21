@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ANPHY-Sleep: high-density sleep EEG and polysomnography in healthy adults",
-  "description": "ANPHY-Sleep is an open sleep database of uninterrupted overnight recordings from 29 healthy adults (ages 20-44). It combines 1000 Hz 83-channel high-density scalp EEG with AASM polysomnography (EOG, chin and tibialis EMG, ECG). The BIDS curation includes board-certified 30-second sleep-stage annotations, co-registered 3D electrode coordinates, and participant-level sleep macrostructure metrics.",
-  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 system at 1000 Hz. They used 83 collodion-glued 10-10 scalp electrodes plus 2 EOG, 6 EMG and 2 ECG channels. Sleep stages were manually scored in 30-second epochs per AASM guidelines by a board-certified polysomnography technologist. Electrode positions are group-average co-registered 3D coordinates.",
+  "description": "ANPHY-Sleep is an open dataset of uninterrupted overnight high-density scalp EEG (83 channels) combined with AASM polysomnography (EOG, EMG, ECG), recorded at 1000 Hz from 29 healthy adults aged 20-44 years. It includes board-certified 30-second sleep stage annotations, co-registered 3D digitized electrode coordinates, and participant demographics with sleep macrostructure metrics. The recordings, totaling about 217.8 hours, are curated in BIDS format for studies of sleep neurophysiology.",
+  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 amplifier at 1000 Hz, using 83 collodion-glued 10-10 scalp electrodes plus EOG, chin and bilateral anterior tibialis EMG, and modified lead-II ECG. Sleep stages were manually scored in 30-second epochs per AASM guidelines by a board-certified polysomnography technologist. Electrode positions were digitized and co-registered, and EDF+C headers were de-identified and unit-normalized.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,9 +24,10 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
     },
     {
       "term": "Polysomnography",
@@ -37,9 +38,6 @@
       "term": "Sleep",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "high-density EEG"
     },
     {
       "term": "sleep staging"
@@ -86,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ef45e3055d699c4c04c346472214ac6f23610d38bf30d872fc8789da61644a65"
+  "source_hash": "fe2fdf1bd23681539fa4c9653da3e05b5f297a55daa6af97df816cf1874b944c"
 }
