@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)`.
+Automated signal quality and feasibility summary for `ANPHY-Sleep`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)",
+  "title": "ANPHY-Sleep",
   "description": "ANPHY-Sleep is an open sleep database of uninterrupted overnight recordings from 29 healthy adults, combining 83-channel high-density scalp EEG with AASM polysomnography (EOG, EMG, ECG) sampled at 1000 Hz. The dataset includes board-certified 30-second sleep-stage annotations, co-registered 3D electrode coordinates, and participant demographics with sleep macrostructure metrics. It is curated in BIDS-EEG format to support sleep neuroscience and high-density EEG analysis.",
   "methods_description": "Overnight recordings were acquired at the Research Sleep Laboratory of the McGill University Health Centre / Montreal Neurological Institute on a 256-channel Nihon Kohden JE-120 system. Eighty-three collodion-glued 10-10 scalp electrodes were recorded together with EOG, chin and bilateral anterior tibialis EMG, and modified lead-II ECG at 1000 Hz. Sleep stages were manually scored in 30-s epochs per AASM guidelines by a board-certified polysomnography technologist.",
   "license": "CC0-1.0",

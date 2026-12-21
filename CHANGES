@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Restored Name, README.md H1, .nemar/metadata.json title, and derivatives/neuralreport/README.md title verbatim to 'ANPHY-Sleep' per the 2026-12-06 admin denial and bumped Version to 1.0.4.
+
 1.0.3	2026-12-20
   - Replaced internal framework name in GeneratedBy[0].Name, aligned derivatives/neuralreport/README.md title with dataset Name, and bumped Version to 1.0.3.
 

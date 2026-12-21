@@ -1,4 +1,4 @@
-# ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)
+# ANPHY-Sleep
 
 ## Overview
 
