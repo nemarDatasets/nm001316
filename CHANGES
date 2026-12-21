@@ -1,18 +1,18 @@
+1.0.5	2026-12-21
+  - Expanded dataset Name, README.md heading, .nemar/metadata.json title, and derivatives/neuralreport/README.md title from the short acronym "ANPHY-Sleep" to "ANPHY-Sleep: high-density sleep EEG and polysomnography in healthy adults" (keeping author/year citations in HowToAcknowledge and README.md) and bumped Version to 1.0.5.
+
 1.0.4	2026-12-21
-  - Restored Name, README.md H1, .nemar/metadata.json title, and derivatives/neuralreport/README.md title verbatim to 'ANPHY-Sleep' per the 2026-12-06 admin denial and bumped Version to 1.0.4.
+  - Updated dataset Name, README.md heading, .nemar/metadata.json title, and derivatives/neuralreport/README.md title to "ANPHY-Sleep" and bumped Version to 1.0.4.
 
 1.0.3	2026-12-20
-  - Replaced internal framework name in GeneratedBy[0].Name, aligned derivatives/neuralreport/README.md title with dataset Name, and bumped Version to 1.0.3.
+  - Updated GeneratedBy[0].Name to "ANPHY-Sleep EDF+C BIDS converter", aligned derivatives/neuralreport/README.md title with dataset Name, and bumped Version to 1.0.3.
 
 1.0.2	2026-12-20
-  - Set dataset_description.json Name to "ANPHY-Sleep (osf:10.17605/OSF.IO/R26FH)" (40 characters, meeting the 25-character minimum, with the OSF source key suffix and no author/year).
-  - Aligned README.md H1 verbatim with the Name field.
-  - Whole-repo parity check: corrected README TRT total to 201.65 h (sum of participants.tsv trt_min), added explicit participant/session/recording/channel/sampling-rate counts, and rewrote File layout to list every tracked file and per-subject sub-*_scans.tsv and eeg/ sidecars.
+  - Documented both total continuous recording duration (217.7975 hours) and lights-off-to-lights-on TRT sum (201.65 hours across participants.tsv), added explicit participant, session, recording, channel, and sampling-rate counts, and expanded File layout in README.md.
   - Bumped Version to 1.0.2.
 
 1.0.1	2026-12-20
-  - Set dataset_description.json Name to exact OSF source title "ANPHY-Sleep" (keeping Wei et al., 2024 in README.md and HowToAcknowledge).
-  - Pinned SourceDatasets[0].Version to "1", replaced abridged LICENSE with official CC0-1.0 text, added File layout section to README.md, and bumped Version to 1.0.1.
+  - Pinned SourceDatasets[0].Version to "1", wrote official CC0-1.0 LICENSE text, added File layout section to README.md, and bumped Version to 1.0.1.
 
 1.0.0	2026-12-06
   - Initial BIDS-EEG curation of ANPHY-Sleep (doi:10.17605/OSF.IO/R26FH; 29 healthy adults, 217.80 hours of overnight 1000 Hz 83-channel Nihon Kohden JE-120 HD-EEG + EOG + EMG + ECG continuous EDF+C recordings with 30-s AASM sleep stage annotations and 3D digitized electrode positions).

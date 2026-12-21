@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `ANPHY-Sleep`.
+Automated signal quality and feasibility summary for `ANPHY-Sleep: high-density sleep EEG and polysomnography in healthy adults`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
