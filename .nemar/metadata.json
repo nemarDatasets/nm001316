@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ANPHY-Sleep: high-density sleep EEG and polysomnography in healthy adults",
-  "description": "ANPHY-Sleep is an open dataset of uninterrupted overnight high-density scalp EEG (83 channels) combined with AASM polysomnography (EOG, EMG, ECG), recorded at 1000 Hz from 29 healthy adults aged 20-44 years. It includes board-certified 30-second sleep stage annotations, co-registered 3D digitized electrode coordinates, and participant demographics with sleep macrostructure metrics. The recordings, totaling about 217.8 hours, are curated in BIDS format for studies of sleep neurophysiology.",
-  "methods_description": "Overnight recordings were acquired on a 256-channel Nihon Kohden JE-120 amplifier at 1000 Hz, using 83 collodion-glued 10-10 scalp electrodes plus EOG, chin and bilateral anterior tibialis EMG, and modified lead-II ECG. Sleep stages were manually scored in 30-second epochs per AASM guidelines by a board-certified polysomnography technologist. Electrode positions were digitized and co-registered, and EDF+C headers were de-identified and unit-normalized.",
+  "description": "ANPHY-Sleep is an open sleep database of uninterrupted overnight high-density scalp EEG (83 channels, 1000 Hz) combined with AASM polysomnography (EOG, EMG, ECG) from 29 healthy adults aged 20-44. Recordings total about 217.8 hours and include 30-second sleep-stage annotations scored by a board-certified technologist and co-registered 3D digitized electrode coordinates. The data are curated in BIDS-EEG format together with participant demographics and sleep macrostructure metrics.",
+  "methods_description": "Overnight recordings were acquired at 1000 Hz on a Nihon Kohden JE-120 amplifier using 83 collodion-glued 10-10 scalp electrodes plus EOG, chin and anterior tibialis EMG, and modified lead-II ECG. Sleep was manually scored in Polysmith 12.0 in 30-s epochs according to AASM guidelines. Electrode positions were co-registered as group-average 3D coordinates. EDF+C headers were de-identified and EOG/EMG physical dimensions were normalized to uV.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,15 +35,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "sleep staging"
+      "term": "sleep stages"
     },
     {
       "term": "healthy adults"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fe2fdf1bd23681539fa4c9653da3e05b5f297a55daa6af97df816cf1874b944c"
+  "source_hash": "0cd921c7c54f83daa7eeb8d59b6465ebc4fb8d28cc33e005714efc497dc8ef32"
 }
