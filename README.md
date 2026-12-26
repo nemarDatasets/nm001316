@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001316-blue)](https://doi.org/10.82901/nemar.nm001316)
+
 # ANPHY-Sleep: high-density sleep EEG and polysomnography in healthy adults
 
 ## Overview
